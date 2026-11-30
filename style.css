@@ -4,9 +4,10 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --green:        #266A39;
-  --green-dark:   #1A4D28;
+  --green:        #27693A;
+  --green-dark:   #154734;
   --green-mid:    #3D8F52;
+  --gold:         #FFB81C;
   --green-light:  #E6F4EA;
   --green-border: #B2D9BB;
   --text:         #1A1A1A;

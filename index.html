@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Friends That — Apps for the people you do life with</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="description" content="A family of private iOS apps built for small groups of friends. Plan trips, track scores, and do more together." />
   <link rel="stylesheet" href="style.css" />
   <style>
@@ -69,11 +71,11 @@
     }
     .app-icon-wrap {
       width: 52px; height: 52px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 13px;
-      display: flex; align-items: center; justify-content: center;
+      border-radius: 13px; overflow: hidden;
+      box-shadow: 0 0 0 2px rgba(255,255,255,0.25);
       flex-shrink: 0;
     }
+    .app-icon-wrap img { width: 100%; height: 100%; display: block; }
     .app-icon-wrap svg { width: 26px; height: 26px; stroke: #fff; fill: none; stroke-width: 1.6; }
     .app-card-header-text { flex: 1; }
     .app-card-header-text h3 {
@@ -152,9 +154,7 @@
 
       <a href="travel.html" class="app-card">
         <div class="app-card-header">
-          <div class="app-icon-wrap">
-            <svg viewBox="0 0 24 24"><path d="M3 12h18M12 3l9 9-9 9"/><path d="M8 7l-5 5 5 5"/></svg>
-          </div>
+          <div class="app-icon-wrap"><img src="assets/travel-icon.png" alt="" width="52" height="52" /></div>
           <div class="app-card-header-text">
             <h3>Friends That Travel</h3>
             <p>Trip companion app</p>
@@ -175,9 +175,7 @@
 
       <a href="game.html" class="app-card">
         <div class="app-card-header">
-          <div class="app-icon-wrap">
-            <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4M8 10v4M15 12h.01M18 12h.01"/></svg>
-          </div>
+          <div class="app-icon-wrap"><img src="assets/game-icon.png" alt="" width="52" height="52" /></div>
           <div class="app-card-header-text">
             <h3>Friends That Game</h3>
             <p>Score tracking app</p>
