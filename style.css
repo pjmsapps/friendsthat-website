@@ -101,6 +101,7 @@ footer {
   letter-spacing: 0.2px;
 }
 .badge-green { background: var(--green-light); color: var(--green-dark); border: 0.5px solid var(--green-border); }
+.badge-solid { background: var(--green); color: #fff; border: 0.5px solid var(--green-dark); font-weight: 600; }
 .badge-gray  { background: #F0F0EE; color: var(--text-muted); border: 0.5px solid var(--border); }
 
 /* ── Buttons ── */
@@ -160,4 +161,10 @@ footer {
   .nav-links { gap: 1rem; }
   .section { padding: 3rem 1.25rem; }
   footer { flex-direction: column; align-items: flex-start; }
+}
+
+/* Gold accent bar under the main headline (brand gold from the apps) */
+.hero h1::after, .app-hero h1::after {
+  content: ''; display: block; width: 48px; height: 4px;
+  background: var(--gold); border-radius: 2px; margin: 16px auto 0;
 }
