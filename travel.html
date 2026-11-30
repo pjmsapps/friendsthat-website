@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Friends That Travel — Trip companion app</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="description" content="Plan trips together. Shared itinerary, expense splitting, maps, and end-of-trip settlement for your travel group." />
   <link rel="stylesheet" href="style.css" />
   <style>
@@ -15,19 +17,19 @@
     }
     .app-hero .badge-hero {
       display: inline-block;
-      background: rgba(255,255,255,0.15);
-      color: rgba(255,255,255,0.9);
+      background: rgba(255,184,28,0.18);
+      color: #FFB81C;
       font-size: 11px; font-weight: 500; letter-spacing: 0.3px;
       padding: 4px 12px; border-radius: 100px;
       margin-bottom: 1.5rem;
     }
     .app-hero .app-icon-large {
       width: 80px; height: 80px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 20px;
-      display: flex; align-items: center; justify-content: center;
+      border-radius: 20px; overflow: hidden;
       margin: 0 auto 1.5rem;
+      box-shadow: 0 0 0 2px rgba(255,255,255,0.25);
     }
+    .app-hero .app-icon-large img { width: 100%; height: 100%; display: block; }
     .app-hero .app-icon-large svg {
       width: 40px; height: 40px; stroke: #fff; fill: none; stroke-width: 1.4;
     }
@@ -107,9 +109,7 @@
 
 <header class="app-hero">
   <span class="badge-hero">iPhone &amp; Android</span>
-  <div class="app-icon-large">
-    <svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3z"/><path d="M14 14l7 7M21 14l-7 7"/></svg>
-  </div>
+  <div class="app-icon-large"><img src="assets/travel-icon.png" alt="Friends That Travel app icon" width="80" height="80" /></div>
   <h1>Friends That Travel</h1>
   <p>One app for your whole trip. Itinerary, expenses, maps, and settlement — shared in real time with your group.</p>
 </header>

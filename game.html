@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Friends That Game — Score tracking for your game group</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="description" content="Distributed scorekeeper for card and board games. Everyone tracks their own score on their own phone — real-time leaderboard, no more passing the phone around." />
   <link rel="stylesheet" href="style.css" />
   <style>
@@ -15,19 +17,19 @@
     }
     .app-hero .badge-hero {
       display: inline-block;
-      background: rgba(255,255,255,0.15);
-      color: rgba(255,255,255,0.9);
+      background: rgba(255,184,28,0.18);
+      color: #FFB81C;
       font-size: 11px; font-weight: 500; letter-spacing: 0.3px;
       padding: 4px 12px; border-radius: 100px;
       margin-bottom: 1.5rem;
     }
     .app-hero .app-icon-large {
       width: 80px; height: 80px;
-      background: rgba(255,255,255,0.15);
-      border-radius: 20px;
-      display: flex; align-items: center; justify-content: center;
+      border-radius: 20px; overflow: hidden;
       margin: 0 auto 1.5rem;
+      box-shadow: 0 0 0 2px rgba(255,255,255,0.25);
     }
+    .app-hero .app-icon-large img { width: 100%; height: 100%; display: block; }
     .app-hero .app-icon-large svg {
       width: 40px; height: 40px; stroke: #fff; fill: none; stroke-width: 1.4;
     }
@@ -123,9 +125,7 @@
 
 <header class="app-hero">
   <span class="badge-hero">iPhone &amp; Android</span>
-  <div class="app-icon-large">
-    <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4M8 10v4M15 12h.01M18 12h.01"/></svg>
-  </div>
+  <div class="app-icon-large"><img src="assets/game-icon.png" alt="Friends That Game app icon" width="80" height="80" /></div>
   <h1>Friends That Game</h1>
   <p>Scorekeeper for card and board games. Keep score for the whole table on one phone, or let everyone enter their own — no more passing the phone around.</p>
 </header>
