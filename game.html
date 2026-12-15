@@ -3,23 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#27693A" />
   <title>Friends That Game — Multiplayer scorekeeper for game night</title>
   <link rel="canonical" href="https://friendsthat.app/game" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="description" content="Multiplayer scorekeeper for game night. Everyone joins with a 4-letter code, enters their own score each round, and the leaderboard updates live." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Friends That" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://friendsthat.app/game" />
   <meta property="og:title" content="Friends That Game — Multiplayer scorekeeper for game night" />
   <meta property="og:description" content="Multiplayer scorekeeper for game night. Everyone joins with a 4-letter code, enters their own score each round, and the leaderboard updates live." />
   <meta property="og:image" content="https://friendsthat.app/assets/og-default.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Friends That — apps for friends that do life together" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Friends That Game — Multiplayer scorekeeper for game night" />
   <meta name="twitter:description" content="Multiplayer scorekeeper for game night. Everyone joins with a 4-letter code, enters their own score each round, and the leaderboard updates live." />
   <meta name="twitter:image" content="https://friendsthat.app/assets/og-default.png" />
+  <meta name="twitter:image:alt" content="Friends That — apps for friends that do life together" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,14 +32,20 @@
     "name": "Friends That Game",
     "description": "Multiplayer scorekeeper for game night. Everyone joins with a 4-letter code, enters their own score each round, and the leaderboard updates live.",
     "url": "https://friendsthat.app/game",
+    "image": "https://friendsthat.app/assets/game-icon.png",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "iOS, Android",
+    "inLanguage": "en",
+    "author": { "@id": "https://friendsthat.app/#organization" },
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
     },
-    "installUrl": "https://play.google.com/store/apps/details?id=com.pjknapps.friendsthatgame"
+    "installUrl": "https://play.google.com/store/apps/details?id=com.pjknapps.friendsthatgame",
+    "sameAs": [
+      "https://play.google.com/store/apps/details?id=com.pjknapps.friendsthatgame"
+    ]
   }
   </script>
   <link rel="stylesheet" href="style.css" />
@@ -156,7 +167,7 @@
 
 <header class="app-hero">
   <span class="badge-hero">iPhone &amp; Android</span>
-  <div class="app-icon-large"><img src="assets/game-icon.png" alt="Friends That Game app icon" width="80" height="80" /></div>
+  <div class="app-icon-large"><img src="assets/game-icon.png" alt="Friends That Game app icon" width="80" height="80" decoding="async" fetchpriority="high" /></div>
   <h1>Friends That Game</h1>
   <p>The score sheet for game night where nobody gets stuck keeping score. Everyone joins on their own phone with a 4-letter code and enters their own score each round, and the leaderboard updates live for the whole table. Someone without a phone? One person can keep score for them, or for the whole table.</p>
 </header>
@@ -299,6 +310,7 @@
     <a href="/game">Game</a>
     <a href="/eat">Eat</a>
     <a href="/privacy">Privacy policy</a>
+    <a href="/delete-account">Delete account</a>
     <a href="mailto:privacy@friendsthat.app">Contact</a>
   </nav>
 </footer>

@@ -3,23 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#27693A" />
   <title>Friends That — Apps for Friends That™ do life together</title>
   <link rel="canonical" href="https://friendsthat.app/" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="description" content="Apps for Friends That™ do life together. A trip, game night, or your next meal. Share with the people you do life with." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Friends That" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://friendsthat.app/" />
   <meta property="og:title" content="Friends That — Apps for Friends That™ do life together" />
   <meta property="og:description" content="Apps for Friends That™ do life together. A trip, game night, or your next meal. Share with the people you do life with." />
   <meta property="og:image" content="https://friendsthat.app/assets/og-default.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Friends That — apps for friends that do life together" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Friends That — Apps for Friends That™ do life together" />
   <meta name="twitter:description" content="Apps for Friends That™ do life together. A trip, game night, or your next meal. Share with the people you do life with." />
   <meta name="twitter:image" content="https://friendsthat.app/assets/og-default.png" />
+  <meta name="twitter:image:alt" content="Friends That — apps for friends that do life together" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,13 +34,16 @@
         "@id": "https://friendsthat.app/#organization",
         "name": "Friends That Apps",
         "url": "https://friendsthat.app/",
-        "logo": "https://friendsthat.app/assets/apple-touch-icon.png"
+        "logo": "https://friendsthat.app/assets/apple-touch-icon.png",
+        "email": "privacy@friendsthat.app",
+        "description": "Apps for Friends That™ do life together."
       },
       {
         "@type": "WebSite",
         "@id": "https://friendsthat.app/#website",
         "name": "Friends That",
         "url": "https://friendsthat.app/",
+        "inLanguage": "en",
         "publisher": { "@id": "https://friendsthat.app/#organization" },
         "description": "Apps for Friends That™ do life together. A trip, game night, or your next meal."
       }
@@ -164,16 +172,7 @@
       border-bottom: 0.5px solid var(--green-border);
       padding: 1.6rem 1rem; text-align: center;
     }
-    .brand-section h2 {
-      font-size: clamp(22px, 4vw, 32px);
-      font-weight: 700; letter-spacing: -0.5px;
-      margin-bottom: 0.75rem; color: var(--green-dark);
-    }
-    .brand-section h2 em {
-      font-style: italic; font-weight: 400;
-      font-family: Georgia, "Times New Roman", serif;
-    }
-    .brand-section .tagline {
+    .brand-section h2.tagline {
       font-size: clamp(12px, 3.7vw, 22px);
       font-weight: 600; letter-spacing: -0.3px;
       color: var(--green-dark);
@@ -217,7 +216,7 @@
         </div>
         <a href="/travel" class="app-card-link">
         <div class="app-card-header">
-          <div class="app-icon-wrap"><img src="assets/travel-icon.png" alt="Friends That Travel app icon" width="52" height="52" /></div>
+          <div class="app-icon-wrap"><img src="assets/travel-icon.png" alt="Friends That Travel app icon" width="52" height="52" loading="lazy" decoding="async" /></div>
           <div class="app-card-header-text">
             <h3>Friends That Travel</h3>
             <p>Trip companion app</p>
@@ -244,7 +243,7 @@
         </div>
         <a href="/game" class="app-card-link">
         <div class="app-card-header">
-          <div class="app-icon-wrap"><img src="assets/game-icon.png" alt="Friends That Game app icon" width="52" height="52" /></div>
+          <div class="app-icon-wrap"><img src="assets/game-icon.png" alt="Friends That Game app icon" width="52" height="52" loading="lazy" decoding="async" /></div>
           <div class="app-card-header-text">
             <h3>Friends That Game</h3>
             <p>Score tracking app</p>
@@ -270,7 +269,7 @@
         </div>
         <a href="/eat" class="app-card-link">
         <div class="app-card-header">
-          <div class="app-icon-wrap"><img src="assets/eat-icon.png" alt="Friends That Eat app icon" width="52" height="52" /></div>
+          <div class="app-icon-wrap"><img src="assets/eat-icon.png" alt="Friends That Eat app icon" width="52" height="52" loading="lazy" decoding="async" /></div>
           <div class="app-card-header-text">
             <h3>Friends That Eat</h3>
             <p>Food places &amp; meetups</p>
@@ -293,9 +292,9 @@
   </div>
 </section>
 
-<div class="brand-section">
-  <p class="tagline">Apps for Friends That<sup class="tm">™</sup> do life together.</p>
-</div>
+<section class="brand-section" aria-label="Brand">
+  <h2 class="tagline">Apps for Friends That<sup class="tm">™</sup> do life together.</h2>
+</section>
 
 <footer>
   <span class="footer-brand">Friends That</span>
@@ -305,6 +304,7 @@
     <a href="/game">Game</a>
     <a href="/eat">Eat</a>
     <a href="/privacy">Privacy policy</a>
+    <a href="/delete-account">Delete account</a>
     <a href="mailto:privacy@friendsthat.app">Contact</a>
   </nav>
 </footer>

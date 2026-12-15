@@ -157,10 +157,21 @@ footer {
 .prose a  { color: var(--green); }
 
 @media (max-width: 640px) {
-  nav { padding: 0 1rem; }
-  .nav-links { gap: 1rem; }
+  nav {
+    padding: 0.55rem 1rem;
+    height: auto;
+    min-height: 56px;
+    flex-wrap: wrap;
+    gap: 0.45rem 1rem;
+  }
+  .nav-links {
+    gap: 0.75rem 1rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
   .section { padding: 3rem 1.25rem; }
   footer { flex-direction: column; align-items: flex-start; }
+  .footer-links { flex-wrap: wrap; gap: 0.75rem 1.25rem; }
 }
 
 /* Gold accent bar under the main headline (brand gold from the apps) */
