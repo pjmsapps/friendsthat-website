@@ -1,13 +1,16 @@
 /* Friends That — brand stylesheet */
-/* Brand green: #266A39 */
+/* Brand green (Baylor Green PMS 3435 C): #154734 — canonical via --green / --green-dark */
+/* Icon/launch green #27693A — app icon tiles & favicon/theme-color; may change later — see --icon-green */
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --green:        #27693A;
-  --green-dark:   #154734;
+  --green-dark:   #154734; /* Baylor Green PMS 3435 C — canonical brand */
+  --green:        var(--green-dark); /* brand text & UI alias */
+  /* Launch/icon green used by app icons; keep tiles/favicon/theme-color on this until icons change */
+  --icon-green:   #27693A;
   --green-mid:    #3D8F52;
-  --gold:         #FFB81C;
+  --gold:         #FFB81C; /* University Gold */
   --green-light:  #E6F4EA;
   --green-border: #B2D9BB;
   --text:         #1A1A1A;
@@ -32,6 +35,20 @@ body {
 a { color: var(--green); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
+/* Trademark mark — small superscript; pair with aria-hidden when decorative */
+.tm {
+  font-size: 0.45em;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 0;
+  margin-left: 0.06em;
+}
+/* Header/footer wordmark TM: sit at the top of the italic wordmark line */
+.nav-wordmark .tm,
+.footer-brand .tm {
+  vertical-align: top;
+}
+
 /* ── Nav ── */
 nav {
   position: sticky; top: 0; z-index: 100;
@@ -50,7 +67,7 @@ nav {
 }
 .nav-logo-mark {
   width: 28px; height: 28px;
-  background: var(--green);
+  background: var(--icon-green);
   border-radius: 7px;
   display: flex; align-items: center; justify-content: center;
 }
