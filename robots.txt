@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /invite
+Disallow: /invite.html
+
+Sitemap: https://friendsthat.app/sitemap.xml
