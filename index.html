@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Friends That — Apps for the people you do life with</title>
+  <title>Friends That — Apps for Friends That™ do life together</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="description" content="Apps for the things friends do together — a trip, game night, or your next meal. Share with the people you do life with." />
+  <meta name="description" content="Apps for Friends That™ do life together. A trip, game night, or your next meal. Share with the people you do life with." />
   <link rel="stylesheet" href="style.css" />
   <style>
     .hero {
@@ -15,15 +15,20 @@
       border-bottom: 0.5px solid var(--border);
     }
     .hero h1 {
-      font-size: clamp(36px, 6vw, 56px);
+      font-size: clamp(22px, 6vw, 48px);
       font-weight: 700; letter-spacing: -1.5px;
-      line-height: 1.1; margin-bottom: 1.25rem;
+      line-height: 1.15; margin-bottom: 1.1rem;
       color: var(--text);
     }
+    .hero-line { display: block; white-space: nowrap; }
     .hero h1 em {
       font-style: italic; font-weight: 400;
       font-family: Georgia, "Times New Roman", serif;
       color: var(--green);
+    }
+    .tm {
+      font-size: 0.45em; font-style: normal; font-weight: 600;
+      line-height: 0; margin-left: 0.06em;
     }
     .hero-lead, .hero-share {
       font-size: clamp(14px, 4.15vw, 18px); color: var(--text-muted);
@@ -31,9 +36,7 @@
       line-height: 1.65;
     }
     .hero-lead { margin-bottom: 1.35rem; }
-    .hero-setup, .hero-examples, .hero-share { white-space: nowrap; }
-    .hero-setup, .hero-examples { display: block; }
-    .hero-examples { margin-top: 0.35rem; }
+    .hero-examples, .hero-share { display: block; white-space: nowrap; }
     @media (max-width: 640px) {
       .hero { padding-left: 1rem; padding-right: 1rem; }
     }
@@ -136,7 +139,7 @@
       font-family: Georgia, "Times New Roman", serif;
     }
     .brand-section .tagline {
-      font-size: clamp(14px, 4vw, 22px);
+      font-size: clamp(12px, 3.7vw, 22px);
       font-weight: 600; letter-spacing: -0.3px;
       color: var(--green-dark);
       white-space: nowrap;
@@ -162,8 +165,8 @@
 </nav>
 
 <section class="hero">
-  <h1>Apps for the people<br>you <em>do life with.</em></h1>
-  <p class="hero-lead"><span class="hero-setup">Apps for the things friends do together</span><span class="hero-examples">a trip, game&nbsp;night, or your next meal.</span></p>
+  <h1><span class="hero-line">Apps for <em>Friends&nbsp;That<sup class="tm">™</sup></em></span><span class="hero-line">do life together.</span></h1>
+  <p class="hero-lead"><span class="hero-examples">a trip, game&nbsp;night, or your next meal.</span></p>
   <p class="hero-share">Share with the people you do life with.</p>
 </section>
 
@@ -256,7 +259,7 @@
 </section>
 
 <div class="brand-section">
-  <p class="tagline">Apps for the people you do life with.</p>
+  <p class="tagline">Apps for Friends That<sup class="tm">™</sup> do life together.</p>
 </div>
 
 <footer>
