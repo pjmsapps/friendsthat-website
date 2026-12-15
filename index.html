@@ -69,10 +69,6 @@
       font-family: Georgia, "Times New Roman", serif;
       color: var(--green);
     }
-    .tm {
-      font-size: 0.45em; font-style: normal; font-weight: 600;
-      line-height: 0; margin-left: 0.06em;
-    }
     .hero-lead, .hero-share {
       font-size: clamp(14px, 4.15vw, 18px); color: var(--text-muted);
       margin: 0 auto;
@@ -124,12 +120,12 @@
       display: block;
     }
     .app-card:hover {
-      box-shadow: 0 8px 32px rgba(38,106,57,0.10);
+      box-shadow: 0 8px 32px rgba(39,105,58,0.10); /* --icon-green #27693A */
       transform: translateY(-2px);
       text-decoration: none;
     }
     .app-card-header {
-      background: var(--green);
+      background: var(--icon-green);
       padding: 1.5rem;
       display: flex; align-items: center; gap: 14px;
     }
@@ -188,7 +184,7 @@
     <div class="nav-logo-mark">
       <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="3"/><circle cx="2" cy="4" r="1.5"/><circle cx="14" cy="4" r="1.5"/><circle cx="2" cy="12" r="1.5"/><circle cx="14" cy="12" r="1.5"/><line x1="4" y1="5" x2="6" y2="7"/><line x1="12" y1="5" x2="10" y2="7"/><line x1="4" y1="11" x2="6" y2="9"/><line x1="12" y1="11" x2="10" y2="9"/></svg>
     </div>
-    <span class="nav-wordmark"><em>Friends That</em></span>
+    <span class="nav-wordmark"><em>Friends That<sup class="tm" aria-hidden="true">™</sup></em></span>
   </a>
   <ul class="nav-links">
     <li><a href="/travel">Travel</a></li>
@@ -297,7 +293,7 @@
 </section>
 
 <footer>
-  <span class="footer-brand">Friends That</span>
+  <span class="footer-brand">Friends That<sup class="tm" aria-hidden="true">™</sup></span>
   <span class="footer-copy">© 2026 Friends That Apps. All rights reserved.</span>
   <nav class="footer-links">
     <a href="/travel">Travel</a>
