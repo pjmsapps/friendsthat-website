@@ -1,0 +1,14 @@
+# Friends That
+
+> Apps for sharing trips, game nights, and meals. Friends That Apps makes Friends That Travel, Friends That Game, and Friends That Eat for iPhone and Android.
+
+Friends That Game is on Google Play and coming soon to iPhone. Friends That Travel and Friends That Eat are coming soon to iPhone and Android. Contact: privacy@friendsthat.app.
+
+## Pages
+
+- [Friends That](https://friendsthat.app/): Home page for the Friends That apps.
+- [Friends That Travel](https://friendsthat.app/travel): Shared trips with a live itinerary, expense splitting, maps, and end-of-trip settlement. Coming soon to iPhone and Android.
+- [Friends That Game](https://friendsthat.app/game): Multiplayer scorekeeper for game night. Players join with a 4-letter code and the leaderboard updates live. On Google Play; coming soon to iPhone.
+- [Friends That Eat](https://friendsthat.app/eat): Places to try and places you've tried, recipes, and meetups with friends. Coming soon to iPhone and Android.
+- [Privacy Policy](https://friendsthat.app/privacy): Privacy policy for Friends That Travel, Friends That Game, and Friends That Eat.
+- [Delete Your Account](https://friendsthat.app/delete-account): How to delete a Friends That Travel, Game, or Eat account and data.
